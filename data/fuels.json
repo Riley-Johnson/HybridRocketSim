@@ -1,0 +1,65 @@
+{
+  "Paraffin": {
+    "a": 0.17,
+    "n": 0.5,
+    "density": 900,
+    "CEAString": {
+      "compound 1": {
+        "name": "Paraffin",
+        "composition": "C 20  H 42",
+        "mass percent": "wt%=100",
+        "h_formation": "h,cal=-108900",
+        "temp": "t(k)=298.15"
+      }
+    }
+  },
+  "HTPB": {
+    "a": 0.1676,
+    "n": 0.347,
+    "density": 900,
+    "CEAString": {
+      "compound 1": {
+        "name": "HTPB",
+        "composition": "C 7.337  H 10.982  O 0.058",
+        "mass percent": "wt%=100",
+        "h_formation": "h,cal=-2970.0",
+        "temp": "t(k)=298.15"
+      }
+    }
+  },
+  "HTPB_Paraffin_50_50": {
+    "a": 0.0255,
+    "n": 0.679,
+    "density": 900,
+    "CEAString": {
+      "compound 1": {
+        "name": "HTPB",
+        "composition": "C 7.337  H 10.982  O 0.058",
+        "mass percent": "wt%=50",
+        "h_formation": "h,cal=-2970.0",
+        "temp": "t(k)=298.15",
+        "compound 2": {
+          "name": "Paraffin",
+          "composition": "C 20  H 42",
+          "mass percent": "wt%=50",
+          "h_formation": "h,cal=-108900",
+          "temp": "t(k)=298.15"
+        }
+      }
+    }
+  },
+  "ABS": {
+    "a": 0.038,
+    "n": 0.5,
+    "density": 1050,
+    "CEAString": {
+      "compound 1": {
+        "name": "ABS",
+        "composition": "C 7.337  H 10.982  O 0.058",
+        "mass percent": "wt%=100",
+        "h_formation": "h,cal=-2970.0",
+        "temp": "t(k)=298.15"
+      }
+    }
+  }
+}

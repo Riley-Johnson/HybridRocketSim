@@ -1,0 +1,35 @@
+{
+  "sim frequency (hz)": 100,
+
+  "fuel grain": {
+    "grain length (meters)": 0.2,
+    "grain diameter (meters)": 0.01,
+    "port diameter (meters)": 0.005,
+    "fuel type": "Paraffin"
+  },
+
+  "n2o tank": {
+    "n2o temperature (kelvin)": 293.1,
+    "n2o tank volume (meters^3)": 0.00078900312,
+    "n2o mass (kg)": 0.5
+  },
+
+  "nozzle": {
+    "throat diameter (meters)": 0.0056,
+    "exit diameter (meters)": 0.011,
+    "c-star efficiency": 0.8,
+    "ambient pressure (pascals)": 101325,
+    "total chamber volume (meters^3)": 0.0001
+  },
+
+  "injector": {
+    "injector diameter (meters)": 0.002,
+    "injector length (meters)": 0.01,
+    "number of injectors": 1,
+    "main discharge coefficient": 0.361,
+    "spc discharge coefficient": 1,
+    "initial mass flow (kg/s)": 0.0001,
+    "injector model": "SPI"
+  }
+}
+
